@@ -85,5 +85,5 @@ This is done by the method:
 
 The time complexity of the function checkXFlags is O(N), so the total time complexity is O(N log N) due to the bisection time.
 
-##Golden solution O(N)
+## Golden solution O(N)
 TBD
