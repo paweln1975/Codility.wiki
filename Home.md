@@ -7,5 +7,5 @@ Implemented algorithms:
 
 Lesson 10
 Prime and composite numbers
-* [Flags](/Flags)
+* [Flags](/paweln/Codility/wiki/Flags)
 
