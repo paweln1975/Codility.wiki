@@ -1,4 +1,5 @@
 # Task
+The problem asks for the maximum number of flags that can be set on mountain peaks.
 
 A non-empty array A consisting of N integers is given.
 
@@ -62,4 +63,25 @@ each element of array A is an integer within the range [0..1,000,000,000].
 
 
 # Solution
+## Fast Solution O(N log N)
+
+The result can be found by bisection. If we know that x flags can be set, then we also know that
+x−1, x−2, . . . , 1 flags can be set. Otherwise, if x flags cannot be set, then x+1, x+2, . . . , √N
+flags cannot be set either. Using bisection we can reduce the problem to checking whether x
+flags can be set. Notice that we can always greedily set a flag on the first peak.
+
+Let’s create an array, peaks, to specify whether each element i is a peak.
+This is done by the method:
+`boolean[] createPeaks (int A[]).`
+The time complexity of creating an array of peaks is O(N).
+
+Then let's check if x flags can be set on the peaks with the condtion that distance between flags on indexes P and Q is the absolute value |P − Q|.
+This is done by the method:
+`private boolean checkXFlags (int x, boolean[] peaks)`
+
+Finally using binary search algorithm find the maximum number of flags starting with the values from range min = 1 and max = sqrt (len(A)) + 1.
+This is done by the method:
+`private int bisectionMethod (int A[])`
+
+The time complexity of the function checkXFlags is O(N), so the total time complexity is O(N log N) due to the bisection time.
 
