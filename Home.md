@@ -5,7 +5,7 @@ All tasks come from Codility website and contains solutions to the challanges fr
 
 Implemented algorithms:
 
-Lesson 10
-Prime and composite numbers
-* [Flags](/paweln1975/Codility/wiki/Flags)
+# Lesson 10
+## Prime and composite numbers
+###  [Flags](/paweln1975/Codility/wiki/Flags)
 
