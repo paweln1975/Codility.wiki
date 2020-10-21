@@ -69,3 +69,16 @@ Write an efficient algorithm for the following assumptions:
 * each element of array A is an integer within the range [0..1,000,000,000].
 
 # Solution
+
+First compute all peaks (the same was done in the Flags task).
+Let’s create an array, peaks, to specify whether each element i is a peak. This is done by the method: 
+`boolean[] createPeaks (int A[])`. 
+The time complexity of creating an array of peaks is O(N).
+
+Additionally we need a method that checks if given range of indexes contains a peak.
+This is done by the method:
+`boolean checkBlockHasPeaks(boolean[] peaks, int leftIndex, int rightIndex)`
+
+The result can be found by iterating over block size starting from 2 and ending on maximum table size.
+We skip the sizes which do not divide the table on the same blocks (as assumed in the task).
+For each size check if all the blocks contains a peak. If yes then we have max number of blocks calculated as divsion of table length by the current block size.
