@@ -1,4 +1,4 @@
-#Task
+# Task
 A binary gap within a positive integer N is any maximal sequence of consecutive zeros that is surrounded by ones at both
 ends in the binary representation of N.
 
@@ -27,7 +27,7 @@ Complexity:
 * expected worst-case time complexity is O(log(N));
 * expected worst-case space complexity is O(1).
 
-#Solution
+# Solution
 
 Create a loop where the N is divided modulo by 2 (or binary shift by 1 could be used).
 Check the lowest bit and count consecutive zeros. If 1 is found compute max binary gap.
