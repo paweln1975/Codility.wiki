@@ -77,11 +77,11 @@ The time complexity of creating an array of peaks is O(N).
 
 Then let's check if x flags can be set on the peaks with the condtion that distance between flags on indexes P and Q is the absolute value |P − Q|.
 This is done by the method:
-`private boolean checkXFlags (int x, boolean[] peaks)`
+`boolean checkXFlags (int x, boolean[] peaks)`
 
 Finally using binary search algorithm find the maximum number of flags starting with the values from range min = 1 and max = sqrt (len(A)) + 1.
 This is done by the method:
-`private int bisectionMethod (int A[])`
+`int bisectionMethod (int A[])`
 
 The time complexity of the function checkXFlags is O(N), so the total time complexity is O(N log N) due to the bisection time.
 
