@@ -82,3 +82,5 @@ This is done by the method:
 The result can be found by iterating over block size starting from 2 and ending on maximum table size.
 We skip the sizes which do not divide the table on the same blocks (as assumed in the task).
 For each size check if all the blocks contains a peak. If yes then we have max number of blocks calculated as divsion of table length by the current block size.
+
+Java code: [Peaks.java](/paweln1975/Codility/blob/master/src/pl/paweln/codility/prime/Peaks.java)
