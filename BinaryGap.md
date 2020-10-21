@@ -32,3 +32,5 @@ Complexity:
 Create a loop where the N is divided modulo by 2 (or binary shift by 1 could be used).
 Check the lowest bit and count consecutive zeros. If 1 is found compute max binary gap.
 Binary gap must be surrounded by 1s so counting it may start only if first 1 is found.
+
+Java code: [BinaryGap.java](/paweln1975/Codility/blob/master/src/pl/paweln/codility/iterations/BinaryGap.java)
