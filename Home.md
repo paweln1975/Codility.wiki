@@ -5,13 +5,11 @@ All tasks come from Codility website and contains solutions to the challanges fr
 
 Implemented algorithms:
 
-# Lesson 1
-## Iterations
+# Lesson 1 Iterations
 ###  [BinaryGap](/paweln1975/Codility/wiki/BinaryGap) 
 Find longest sequence of zeros in binary representation of an integer.
 
-# Lesson 2
-## Arrays
+# Lesson 2 Arrays
 ###  [CyclicRotation](/paweln1975/Codility/wiki/CyclicRotation) 
 Rotate an array to the right by a given number of steps.
 ###  [OddOccurrencesInArray](/paweln1975/Codility/wiki/OddOccurrencesInArray) 
