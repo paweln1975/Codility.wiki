@@ -1,6 +1,6 @@
 Welcome to the Codility wiki!
 
-This is home page for Codility projects.
+This is home page for Codility project.
 All tasks come from Codility website and contains solutions to the challanges from the lesson area.
 
 Implemented algorithms:
