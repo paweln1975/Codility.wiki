@@ -44,5 +44,6 @@ Java code: [DominatorNLogN.java](https://github.com/paweln1975/Codility/blob/mas
 ## Complexity N^2
 
 Count the occurrences of every element
+
 Java code: [DominatorN2.java](https://github.com/paweln1975/Codility/blob/master/src/pl/paweln/codility/leader/DominatorN2.java)
 
