@@ -26,3 +26,5 @@ N is an integer within the range [1..100,000];
 each element of array H is an integer within the range [1..1,000,000,000].
 
 # Solution
+
+Java code: [StoneWall.java](https://github.com/paweln1975/Codility/blob/master/src/pl/paweln/codility/stacks/StoneWall.java)
