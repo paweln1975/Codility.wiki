@@ -50,3 +50,5 @@ Write an efficient algorithm for the following assumptions:
 * each element of array A is an integer within the range [−10,000..10,000].
 
 # Solution
+
+Java code: [MaxDoubleSliceSum.java](https://github.com/paweln1975/Codility/blob/master/src/pl/paweln/codility/slice/MaxDoubleSliceSum.java)
