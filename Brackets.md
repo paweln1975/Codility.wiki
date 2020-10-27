@@ -22,3 +22,5 @@ Write an efficient algorithm for the following assumptions:
 * string S consists only of the following characters: "(", "{", "[", "]", "}" and/or ")".
 
 # Solution
+
+Java code: [Brackets.java](https://github.com/paweln1975/Codility/blob/master/src/pl/paweln/codility/stacks/Brackets.java)
