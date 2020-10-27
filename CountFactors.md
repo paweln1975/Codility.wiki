@@ -5,7 +5,7 @@ For example, 6 is a factor of 24, because M = 4 satisfies the above condition (2
 
 Write a function:
 
-class Solution { public int solution(int N); }
+    class Solution { public int solution(int N); }
 
 that, given a positive integer N, returns the number of its factors.
 
@@ -13,7 +13,7 @@ For example, given N = 24, the function should return 8, because 24 has 8 factor
 
 Write an efficient algorithm for the following assumptions:
 
-N is an integer within the range [1..2,147,483,647].
+* N is an integer within the range [1..2,147,483,647].
 
 # Solution
 Let’s count the number of divisors of n. The easiest approach is to iterate through all the numbers from 1 to n and check whether or not each one is a divisor. The time complexity of this solution is O(n).
