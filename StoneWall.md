@@ -18,7 +18,7 @@ For example, given array H containing N = 9 integers:
 
 the function should return 7. The figure shows one possible arrangement of seven blocks.
 
-[https://codility-frontend-prod.s3.amazonaws.com/media/task_static/stone_wall/static/images/auto/4f1cef49cc46d451e88109d449ab7975.png](wall)
+![wall](https://codility-frontend-prod.s3.amazonaws.com/media/task_static/stone_wall/static/images/auto/4f1cef49cc46d451e88109d449ab7975.png)
 
 Write an efficient algorithm for the following assumptions:
 
