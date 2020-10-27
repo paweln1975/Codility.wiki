@@ -29,3 +29,5 @@ Write an efficient algorithm for the following assumptions:
 * each element of array A is an integer within the range [−2,147,483,648..2,147,483,647].
 
 # Solution
+
+Java code: [Dominator.java](https://github.com/paweln1975/Codility/blob/master/src/pl/paweln/codility/leader/Dominator.java)
