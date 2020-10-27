@@ -41,3 +41,5 @@ Write an efficient algorithm for the following assumptions:
 * the elements of A are all distinct.
 
 # Solution
+
+Java code: [Fish.java](https://github.com/paweln1975/Codility/blob/master/src/pl/paweln/codility/stacks/Fish.java)
