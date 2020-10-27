@@ -18,3 +18,5 @@ Write an efficient algorithm for the following assumptions:
 * each element of array A is an integer within the range [−1,000,000..1,000,000].
 
 # Solution
+
+Java code: [MissingInteger.java](https://github.com/paweln1975/Codility/blob/master/src/pl/paweln/codility/counting/MissingInteger.java)
