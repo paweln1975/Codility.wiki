@@ -43,3 +43,5 @@ Write an efficient algorithm for the following assumptions:
 * each element of array A is an integer within the range [−1,000..1,000].
 
 # Solution
+
+Java code: [TapeEquilibrium.java](https://github.com/paweln1975/Codility/blob/master/src/pl/paweln/codility/timecomplexity/TapeEquilibrium.java)
