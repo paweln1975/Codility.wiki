@@ -34,3 +34,5 @@ Write an efficient algorithm for the following assumptions:
 * all but one of the values in A occur an even number of times.
 
 # Solution
+
+Java code: [OddOccurrencesInArray.java](https://github.com/paweln1975/Codility/blob/master/src/pl/paweln/codility/arrays/OddOccurrencesInArray.java)
