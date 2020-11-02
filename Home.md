@@ -85,5 +85,5 @@ Find the minimal perimeter of any rectangle whose area equals N.
 Divide an array into the maximum number of same-sized blocks, each of which should contain an index P such that A[P - 1] < A[P] > A[P + 1].
 
 # Lesson 11 Sieve of Eratosthenes
-### [CountNonDivisible] (/paweln1975/Codility/wiki/CountNonDivisible)
+### [CountNonDivisible](/paweln1975/Codility/wiki/CountNonDivisible)
 Calculate the number of elements of an array that are not divisors of each element.
