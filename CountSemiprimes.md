@@ -16,9 +16,9 @@ For example, consider an integer N = 26 and arrays P, Q such that:
 
 The number of semiprimes within each of these ranges is as follows:
 
-(1, 26) is 10,
-(4, 10) is 4,
-(16, 20) is 0.
+* (1, 26) is 10,
+* (4, 10) is 4,
+* (16, 20) is 0.
 
 Write a function:
 
