@@ -43,3 +43,17 @@ Write an efficient algorithm for the following assumptions:
 
 # Solution
 
+Complexity O (N * log N)
+
+First, we check how many times each number between 1 to N * 2 appears in the array A.
+Number of occurrences of each element is remembered in the table occurrences undex the index coresponding the value from A table.
+This is done in the O(N) by single scan of input array.
+
+Now we scan the occurrence array to check from head to tail.
+If the number that we are currently scanning occurs, then we subtract its number of occurrence from the location of its multipliers.
+
+For example if we are currently checking the number '3' and its occurrence in the array A is twice, we subtract 2 from answer[3], answer[6], answer[9], answer[12]. This means that we are subtracting the occurrence of 3 from these numbers of multiples of 3. 
+
+Finally an element of the result table (table with the same size as input element) is calculated by subtrack the size of the table and number of divisors  of the element (to have the number of non-divisors).
+
+Java code: 
