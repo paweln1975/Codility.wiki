@@ -40,3 +40,17 @@ Write an efficient algorithm for the following assumptions:
 * M is an integer within the range [1..30,000];
 * each element of arrays P, Q is an integer within the range [1..N];
 * P[i] ≤ Q[i].
+
+# Solution
+
+First calculate all prime number using algorith described here: [Sieve Of Eratosthenes](/paweln1975/Codility/wiki/SieveOfEratosthenes)
+This is done by the method:
+```
+private int[] generatePrimes (int N)
+```
+
+Then calculate all possible semiprimes as the product of all pairs of primes. This is done by the method:
+```
+private int[] calculateSemiPrimes(int N, int[] primes)
+```
+Finally calculate cumulative number of semiprimes to quickly calculate the number of semiprimes in the given range. This is done by the algorithm of cumulative sum.
