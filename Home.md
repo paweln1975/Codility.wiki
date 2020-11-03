@@ -87,3 +87,9 @@ Divide an array into the maximum number of same-sized blocks, each of which shou
 # Lesson 11 Sieve of Eratosthenes
 ### [CountNonDivisible](/paweln1975/Codility/wiki/CountNonDivisible)
 Calculate the number of elements of an array that are not divisors of each element.
+
+### [CountSemiprimes](/paweln1975/Codility/wiki/CountSemiprimes)
+Count the semiprime numbers in the given range [a..b]
+
+### [Sieve of Eratosthenes](/paweln1975/Codility/wiki/SieveOfEratosthenes)
+Implementation of basic algorithm of computing the table of primes lower or equal then given N
