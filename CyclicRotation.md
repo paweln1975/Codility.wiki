@@ -44,5 +44,3 @@ In your solution, focus on correctness. The performance of your solution will no
 
 Calculate the shift value depending on the input array size and K parameter. If K is greater then array size the offset will K % N.
 Create second array and calculate a new index of each element by adding the offset to current index. If index is greater than array size subtract the value of array length.
-
-Java code: [CyclicRotation.java](https://github.com/paweln1975/Codility/blob/master/src/pl/paweln/codility/arrays/CyclicRotation.java)
