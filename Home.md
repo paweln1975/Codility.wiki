@@ -93,3 +93,7 @@ Count the semiprime numbers in the given range [a..b]
 
 ### [Sieve of Eratosthenes](/paweln1975/Codility/wiki/SieveOfEratosthenes)
 Implementation of basic algorithm of computing the table of primes lower or equal then given N
+
+# Lesson 11 Euclidean algorithm
+### [Algorithm algoritm](/paweln1975/Codility/wiki/EuclideanAlgorithm)
+Implementation of basic algorithms based on subtraction, modulo operation and binary shift
