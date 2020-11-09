@@ -28,3 +28,9 @@ Write an efficient algorithm for the following assumptions:
 * N and M are integers within the range [1..1,000,000,000].
 
 # Solution
+
+N and M meet at their least common multiply (LCM). Dividing this LCM by M gets the number of steps(chocolates) that can be eaten.
+
+LCM = N * M / GCM (N, M)
+
+GCM is calculated via Euclidean algorithm with modulo function.
