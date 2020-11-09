@@ -97,3 +97,6 @@ Implementation of basic algorithm of computing the table of primes lower or equa
 # Lesson 11 Euclidean algorithm
 ### [Algorithm algoritm](/paweln1975/Codility/wiki/EuclideanAlgorithm)
 Implementation of basic algorithms based on subtraction, modulo operation and binary shift
+
+### [ChocolatesByNumbers](/paweln1975/Codility/wiki/ChocolatesByNumbers)
+There are N chocolates in a circle. Count the number of chocolates you will eat.
