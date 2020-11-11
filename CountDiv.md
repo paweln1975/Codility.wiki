@@ -16,5 +16,3 @@ Write an efficient algorithm for the following assumptions:
 * A ≤ B.
 
 # Solution
-
-Java code: [CountDiv.java](https://github.com/paweln1975/Codility/blob/master/src/pl/paweln/codility/prefixsums/CountDiv.java)
