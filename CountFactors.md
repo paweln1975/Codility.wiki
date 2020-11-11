@@ -22,4 +22,4 @@ There is a simple way to improve the above solution. Based on one divisor, we ca
 
 Thus, iterating through all the numbers from 1 to √n allows us to find all the divisors. If number n is of the form k2, then the symmetric divisor of k is also k. This divisor should be counted just once.
 
-Java code: [CountFactors.java](/paweln1975/Codility/blob/master/src/pl/paweln/codility/prime/CountFactors.java)
+# Solution
