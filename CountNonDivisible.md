@@ -57,4 +57,3 @@ The time complexity of this algorithm is  O(N * log (N)).
 
 Finally an element of the result table (table with the same size as input element) is calculated by subtrack the size of the table and number of divisors  of the element (to have the number of non-divisors).
 
-Java code: [EratosthenesSieve.java](/paweln1975/Codility/blob/master/src/pl/paweln/codility/sieve/EratosthenesSieve.java)
