@@ -33,17 +33,17 @@ Write an efficient algorithm for the following assumptions:
 ## Complexity O(N)
 If the sequence A0, A1, . . . ,An-1 contains a leader, then after removing a pair of elements of different values, the remaining sequence still has the same leader. Indeed, if we remove two different elements then only one of them could be the leader. Removing pairs of different elements is not trivial. Let’s create an empty stack onto which we will be pushing consecutive elements. After each such operation we check whether the two elements at the top of the stack are different. If they are, we remove them from the stack. Finally, we should iterate through all the elements and count the occurrences of the candidate.
 
-Java code: [Dominator.java](https://github.com/paweln1975/Codility/blob/master/src/pl/paweln/codility/leader/Dominator.java)
+See class Dominator.java
 
 ## Complexity Nlog(N)
 
 Having sorted the sequence, count slices of the same values and find the leader if the leader occurs somewhere in our sequence, then it must occur at index n/2 (the central element). This is because, given that the leader occurs in more than half the total values in the sequence, there are more leader values than will fit on either side of the central element in the sequence.
 
-Java code: [DominatorNLogN.java](https://github.com/paweln1975/Codility/blob/master/src/pl/paweln/codility/leader/DominatorNLogN.java)
+Java code: See class DominatorNLogN.java
 
 ## Complexity N^2
 
 Count the occurrences of every element
 
-Java code: [DominatorN2.java](https://github.com/paweln1975/Codility/blob/master/src/pl/paweln/codility/leader/DominatorN2.java)
+See class DominatorN2.java
 
