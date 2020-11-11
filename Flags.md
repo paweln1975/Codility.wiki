@@ -87,7 +87,6 @@ This is done by the method:
 
 The time complexity of the function checkXFlags is O(N), so the total time complexity is O(N log N) due to the bisection time.
 
-Java code: [Flags.java](https://github.com/paweln1975/Codility/blob/master/src/pl/paweln/codility/prime/Flags.java)
 
 ## Golden solution O(N)
 TBD
