@@ -32,4 +32,3 @@ Calculate second factor by simple division since know first factor and N.
 
 Calculate perimeter as 2 * (firstFactor + secondFactor) and find its minimal value among all of them.
 
-Java code: [MinPerimeterRectangle.java](/paweln1975/Codility/blob/master/src/pl/paweln/codility/prime/MinPerimeterRectangle.java)
