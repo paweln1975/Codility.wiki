@@ -47,4 +47,3 @@ Write an efficient algorithm for the following assumptions:
 
 # Solution
 
-Java code: [PermCheck.java](https://github.com/paweln1975/Codility/blob/master/src/pl/paweln/codility/counting/PermCheck.java)
