@@ -23,4 +23,4 @@ Write an efficient algorithm for the following assumptions:
 
 # Solution
 
-Java code: [Brackets.java](https://github.com/paweln1975/Codility/blob/master/src/pl/paweln/codility/stacks/Brackets.java)
+
