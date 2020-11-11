@@ -41,6 +41,8 @@ Find the minimal average of any slice containing at least two elements.
 Count the number of passing cars on the road.
 
 # Lesson 6 Sorting
+###  [Sorting Algorithms](/paweln1975/Codility/wiki/Sorting)
+Most popular sorting algorithms.
 ###  [Distinct](/paweln1975/Codility/wiki/Distinct)
 Compute number of distinct values in an array.
 ###  [MaxProductOfThree](/paweln1975/Codility/wiki/MaxProductOfThree)
