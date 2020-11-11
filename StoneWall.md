@@ -29,4 +29,3 @@ each element of array H is an integer within the range [1..1,000,000,000].
 
 [Stone wall.pdf](https://codility.com/media/train/solution-stone-wall.pdf)
 
-Java code: [StoneWall.java](https://github.com/paweln1975/Codility/blob/master/src/pl/paweln/codility/stacks/StoneWall.java)
